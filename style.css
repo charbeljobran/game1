@@ -1,0 +1,32 @@
+body {
+    text-align: center;
+    font-family: Arial, sans-serif;
+    background-color: #3d4255;
+    color: #5ecfb1;
+}
+
+h1 {
+    font-size: 60px;
+    margin-top: 30px;
+}
+
+.lables {
+    display: flex;
+    justify-content: center;
+    gap: 100px;
+    font-size: 22px;
+    margin-top: 20px;
+}
+
+.dice-container {
+    display: none;  
+    justify-content: center;
+    gap: 60px;
+    margin-top: 10px;
+}
+
+.dice-container img {
+    width: 150px;
+    height: 150px;
+}
+
